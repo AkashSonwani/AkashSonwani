@@ -2,8 +2,9 @@
 
 
 
-# 💫 About Me:
-👋 Hi, I’m Akash — a builder at heart who loves creating systems that are fresh, efficient, and genuinely useful. I work across the entire stack, from low-level logic to full architectures, choosing tools based on the idea rather than comfort. I explore everything from advanced Python and JavaScript ecosystems to system integrations, real-time communication, custom databases, and modular, scalable designs. My work focuses on building high-utility, minimal tools, full-stack systems that blend voice, text, and automation, and experimental prototypes that stand out instead of blending in. I don’t limit myself to a field — if it’s interesting, I dive in — with the goal of constantly innovating, experimenting, and crafting beautifully engineered systems that feel different.
+About Me:
+
+Hi, I’m Akash — a builder at heart who loves creating systems that are fresh, efficient, and genuinely useful. I work across the entire stack, from low-level logic to full architectures, choosing tools based on the idea rather than comfort. I explore everything from advanced Python and JavaScript ecosystems to system integrations, real-time communication, custom databases, and modular, scalable designs. My work focuses on building high-utility, minimal tools, full-stack systems that blend voice, text, and automation, and experimental prototypes that stand out instead of blending in. I don’t limit myself to a field — if it’s interesting, I dive in — with the goal of constantly innovating, experimenting, and crafting beautifully engineered systems that feel different.
 
 
 ## 🌐 Socials:
